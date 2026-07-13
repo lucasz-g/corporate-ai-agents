@@ -1,6 +1,6 @@
 # Corporate AI Agents
 
-A corporate AI agent architecture designed to allow users to query industrial and operational data using natural language.
+A corporate AI agent project designed to allow users to query industrial and operational data using natural language.
 
 The solution provides structured answers, automated charts, indicators, historical analysis, data-driven suggestions and statistical projections based on previous records.
 
@@ -54,6 +54,12 @@ The solution was deployed through Microsoft Teams, providing users with direct a
 ### Natural language analysis
 
 Users can ask questions about operational data without manually creating SQL queries or dashboards.
+
+<img width="1052" height="668" alt="image" src="https://github.com/user-attachments/assets/728a83ef-432d-4381-aa45-4b35ea44f6cb" />
+
+<img width="1070" height="705" alt="image" src="https://github.com/user-attachments/assets/7e7497f5-d97e-4cce-a390-ce458c386e9c" />
+
+<img width="1085" height="676" alt="image" src="https://github.com/user-attachments/assets/fd6df1d5-2175-4b82-83c3-5c820876998f" />
 
 ### Historical insights
 
